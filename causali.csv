@@ -1,0 +1,9 @@
+codice,descrizione,tipo_insoluto
+AM04,Fondi insufficienti,Mancanza di fondi
+AC01,IBAN errato,Insoluto tecnico
+AC04,Conto chiuso,Insoluto tecnico
+AC06,Conto bloccato,Insoluto tecnico
+AG01,Addebito non consentito su questo conto,Insoluto tecnico
+MD01,Mandato assente o non valido,Insoluto tecnico
+MD06,Rimborso richiesto dal debitore,Contestazione
+MS02,Addebito rifiutato dal debitore,Contestazione
